@@ -1,5 +1,5 @@
 {
-    "updated_at": "2026-11-29 09:21:06",
+    "updated_at": "2026-11-29 17:30:43",
     "macro": {
         "US30Y": {
             "price": 5.32,
@@ -22,13 +22,13 @@
             "direction": "down"
         },
         "GOLD": {
-            "price": 3639.6,
-            "change": 103.8,
+            "price": 3668.5,
+            "change": 132.7,
             "direction": "up"
         },
         "SILVER": {
-            "price": 43.17,
-            "change": 3.12,
+            "price": 43.7,
+            "change": 3.65,
             "direction": "up"
         },
         "USD_KRW": {
