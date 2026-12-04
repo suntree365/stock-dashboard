@@ -1,44 +1,44 @@
 {
-    "updated_at": "2026-12-03 20:10:04",
+    "updated_at": "2026-12-04 16:41:05",
     "macro": {
         "US30Y": {
-            "price": 5.43,
-            "change": 0.01,
-            "direction": "up"
+            "price": 5.42,
+            "change": -0.01,
+            "direction": "down"
         },
         "US10Y": {
             "price": 5.08,
-            "change": 0.02,
+            "change": 0.0,
             "direction": "up"
         },
         "US2Y": {
-            "price": 4.22,
-            "change": 0.01,
-            "direction": "up"
+            "price": 4.21,
+            "change": -0.0,
+            "direction": "down"
         },
         "WTI": {
-            "price": 85.84,
-            "change": -1.15,
+            "price": 83.72,
+            "change": -0.64,
             "direction": "down"
         },
         "GOLD": {
-            "price": 3762.0,
-            "change": 82.5,
-            "direction": "up"
+            "price": 3665.8,
+            "change": -105.1,
+            "direction": "down"
         },
         "SILVER": {
-            "price": 46.6,
-            "change": 2.37,
-            "direction": "up"
+            "price": 43.37,
+            "change": -2.56,
+            "direction": "down"
         },
         "USD_KRW": {
-            "price": 1320.24,
-            "change": -7.24,
+            "price": 1324.31,
+            "change": -1.27,
             "direction": "down"
         },
         "VIX": {
-            "price": 20.12,
-            "change": 1.74,
+            "price": 18.46,
+            "change": 0.08,
             "direction": "up"
         },
         "FED_RATE": {
@@ -136,8 +136,8 @@
     },
     "spac_dart": [
         {
-            "title": "(코스닥)유진스팩10호 - 주권매매거래정지해제 (합병결정 철회)",
-            "link": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261203900687"
+            "title": "오늘 등록된 새로운 SPAC 관련 전자공시 보고서가 없습니다.",
+            "link": "https://dart.fss.or.kr"
         }
     ]
 }
