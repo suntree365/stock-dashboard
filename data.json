@@ -1,5 +1,5 @@
 {
-    "updated_at": "2026-12-08 06:38:16",
+    "updated_at": "2026-12-08 16:29:26",
     "macro": {
         "US30Y": {
             "price": 5.37,
@@ -17,24 +17,24 @@
             "direction": "up"
         },
         "WTI": {
-            "price": 81.31,
-            "change": -1.84,
+            "price": 81.07,
+            "change": -0.52,
             "direction": "down"
         },
         "GOLD": {
-            "price": 3803.5,
-            "change": 20.2,
+            "price": 3812.6,
+            "change": 27.8,
             "direction": "up"
         },
         "SILVER": {
-            "price": 45.48,
-            "change": -0.2,
-            "direction": "down"
+            "price": 46.01,
+            "change": 1.38,
+            "direction": "up"
         },
         "USD_KRW": {
-            "price": 1312.39,
-            "change": -4.0,
-            "direction": "down"
+            "price": 1320.48,
+            "change": 4.57,
+            "direction": "up"
         },
         "VIX": {
             "price": 23.26,
@@ -136,8 +136,12 @@
     },
     "spac_dart": [
         {
-            "title": "오늘 등록된 새로운 SPAC 관련 전자공시 보고서가 없습니다.",
-            "link": "https://dart.fss.or.kr"
+            "title": "(코스닥)아인스팩씨엔에스 - 주주총회소집공고",
+            "link": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261208000284"
+        },
+        {
+            "title": "(코스닥)아인스팩씨엔에스 - [기재정정]주주총회소집결의 (임시주주총회)",
+            "link": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261208900512"
         }
     ]
 }
