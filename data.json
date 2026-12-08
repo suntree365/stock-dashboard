@@ -1,45 +1,45 @@
 {
-    "updated_at": "2026-12-08 16:29:26",
+    "updated_at": "2026-12-09 05:10:51",
     "macro": {
         "US30Y": {
-            "price": 5.37,
-            "change": -0.01,
+            "price": 5.36,
+            "change": -0.0,
             "direction": "down"
         },
         "US10Y": {
             "price": 5.0,
-            "change": -0.02,
+            "change": -0.0,
             "direction": "down"
         },
         "US2Y": {
-            "price": 4.23,
-            "change": 0.01,
+            "price": 4.25,
+            "change": 0.02,
             "direction": "up"
         },
         "WTI": {
-            "price": 81.07,
-            "change": -0.52,
-            "direction": "down"
+            "price": 81.98,
+            "change": 0.39,
+            "direction": "up"
         },
         "GOLD": {
-            "price": 3812.6,
-            "change": 27.8,
+            "price": 3787.0,
+            "change": 2.2,
             "direction": "up"
         },
         "SILVER": {
-            "price": 46.01,
-            "change": 1.38,
+            "price": 45.34,
+            "change": 0.71,
             "direction": "up"
         },
         "USD_KRW": {
-            "price": 1320.48,
-            "change": 4.57,
+            "price": 1318.73,
+            "change": 2.82,
             "direction": "up"
         },
         "VIX": {
-            "price": 23.26,
-            "change": 1.59,
-            "direction": "up"
+            "price": 21.74,
+            "change": -1.52,
+            "direction": "down"
         },
         "FED_RATE": {
             "price": 5.25,
@@ -136,12 +136,8 @@
     },
     "spac_dart": [
         {
-            "title": "(코스닥)아인스팩씨엔에스 - 주주총회소집공고",
-            "link": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261208000284"
-        },
-        {
-            "title": "(코스닥)아인스팩씨엔에스 - [기재정정]주주총회소집결의 (임시주주총회)",
-            "link": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261208900512"
+            "title": "오늘 등록된 새로운 SPAC 관련 전자공시 보고서가 없습니다.",
+            "link": "https://dart.fss.or.kr"
         }
     ]
 }
