@@ -1,5 +1,5 @@
 {
-    "updated_at": "2026-12-13 11:42:36",
+    "updated_at": "2026-12-14 02:17:51",
     "macro": {
         "US30Y": {
             "price": 5.27,
@@ -27,8 +27,8 @@
             "direction": "down"
         },
         "SILVER": {
-            "price": 43.29,
-            "change": -0.61,
+            "price": 43.68,
+            "change": -0.22,
             "direction": "down"
         },
         "USD_KRW": {
