@@ -1,45 +1,45 @@
 {
-    "updated_at": "2026-12-16 21:14:53",
+    "updated_at": "2026-12-17 06:36:40",
     "macro": {
         "US30Y": {
-            "price": 5.24,
-            "change": -0.03,
-            "direction": "down"
+            "price": 5.3,
+            "change": 0.05,
+            "direction": "up"
         },
         "US10Y": {
-            "price": 4.86,
-            "change": -0.02,
-            "direction": "down"
+            "price": 4.89,
+            "change": 0.06,
+            "direction": "up"
         },
         "US2Y": {
-            "price": 4.26,
-            "change": 0.02,
+            "price": 4.28,
+            "change": 0.0,
             "direction": "up"
         },
         "WTI": {
-            "price": 77.04,
-            "change": 0.96,
+            "price": 78.8,
+            "change": 2.72,
             "direction": "up"
         },
         "GOLD": {
-            "price": 3675.6,
-            "change": -62.5,
+            "price": 3678.2,
+            "change": -59.9,
             "direction": "down"
         },
         "SILVER": {
-            "price": 42.22,
-            "change": -0.72,
+            "price": 42.53,
+            "change": -0.41,
             "direction": "down"
         },
         "USD_KRW": {
-            "price": 1352.97,
-            "change": 29.73,
+            "price": 1355.52,
+            "change": 32.28,
             "direction": "up"
         },
         "VIX": {
-            "price": 24.61,
-            "change": 0.0,
-            "direction": "up"
+            "price": 23.77,
+            "change": -1.63,
+            "direction": "down"
         },
         "FED_RATE": {
             "price": 5.25,
