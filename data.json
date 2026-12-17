@@ -1,5 +1,5 @@
 {
-    "updated_at": "2026-12-17 11:08:11",
+    "updated_at": "2026-12-17 18:30:27",
     "macro": {
         "US30Y": {
             "price": 5.3,
@@ -17,28 +17,28 @@
             "direction": "up"
         },
         "WTI": {
-            "price": 79.13,
-            "change": 3.05,
+            "price": 79.37,
+            "change": 1.03,
             "direction": "up"
         },
         "GOLD": {
-            "price": 3691.0,
-            "change": -47.1,
-            "direction": "down"
+            "price": 3699.1,
+            "change": 60.3,
+            "direction": "up"
         },
         "SILVER": {
-            "price": 42.76,
-            "change": -0.18,
-            "direction": "down"
+            "price": 43.42,
+            "change": 2.04,
+            "direction": "up"
         },
         "USD_KRW": {
-            "price": 1350.08,
-            "change": 9.19,
+            "price": 1345.58,
+            "change": 4.69,
             "direction": "up"
         },
         "VIX": {
-            "price": 23.77,
-            "change": -1.63,
+            "price": 22.23,
+            "change": -1.54,
             "direction": "down"
         },
         "FED_RATE": {
@@ -136,8 +136,8 @@
     },
     "spac_dart": [
         {
-            "title": "(코스닥)비엔케이제3호스팩 - 주주명부폐쇄기간또는기준일설정",
-            "link": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261217900186"
+            "title": "오늘 등록된 새로운 SPAC 관련 전자공시 보고서가 없습니다.",
+            "link": "https://dart.fss.or.kr"
         }
     ]
 }
