@@ -1,45 +1,45 @@
 {
-    "updated_at": "2026-12-23 15:59:16",
+    "updated_at": "2026-12-23 23:47:14",
     "macro": {
         "US30Y": {
             "price": 5.4,
-            "change": 0.03,
+            "change": 0.0,
             "direction": "up"
         },
         "US10Y": {
-            "price": 5.01,
-            "change": 0.03,
-            "direction": "up"
-        },
-        "US2Y": {
-            "price": 4.3,
+            "price": 5.02,
             "change": 0.01,
             "direction": "up"
         },
+        "US2Y": {
+            "price": 4.34,
+            "change": 0.03,
+            "direction": "up"
+        },
         "WTI": {
-            "price": 83.52,
-            "change": -0.82,
+            "price": 81.18,
+            "change": -3.16,
             "direction": "down"
         },
         "GOLD": {
-            "price": 3607.4,
+            "price": 3600.7,
+            "change": -6.6,
+            "direction": "down"
+        },
+        "SILVER": {
+            "price": 41.08,
             "change": 0.1,
             "direction": "up"
         },
-        "SILVER": {
-            "price": 41.04,
-            "change": 0.07,
-            "direction": "up"
-        },
         "USD_KRW": {
-            "price": 1339.38,
-            "change": 7.87,
+            "price": 1339.46,
+            "change": 7.95,
             "direction": "up"
         },
         "VIX": {
-            "price": 17.0,
-            "change": -0.39,
-            "direction": "down"
+            "price": 17.43,
+            "change": 0.43,
+            "direction": "up"
         },
         "FED_RATE": {
             "price": 5.25,
@@ -136,8 +136,8 @@
     },
     "spac_dart": [
         {
-            "title": "오늘 등록된 새로운 SPAC 관련 전자공시 보고서가 없습니다.",
-            "link": "https://dart.fss.or.kr"
+            "title": "(코스닥)유진스팩10호 - 기타시장안내 (주권 상장폐지 우려 예고)",
+            "link": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261223900849"
         }
     ]
 }
