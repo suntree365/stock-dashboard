@@ -1,5 +1,5 @@
 {
-    "updated_at": "2026-12-23 04:01:05",
+    "updated_at": "2026-12-23 09:16:29",
     "macro": {
         "US30Y": {
             "price": 5.41,
@@ -17,28 +17,28 @@
             "direction": "up"
         },
         "WTI": {
-            "price": 83.93,
-            "change": 1.99,
+            "price": 84.28,
+            "change": 2.34,
             "direction": "up"
         },
         "GOLD": {
-            "price": 3607.9,
-            "change": -28.0,
+            "price": 3618.9,
+            "change": -17.0,
             "direction": "down"
         },
         "SILVER": {
-            "price": 41.4,
-            "change": -0.53,
+            "price": 41.74,
+            "change": -0.18,
             "direction": "down"
         },
         "USD_KRW": {
-            "price": 1337.29,
-            "change": -5.11,
-            "direction": "down"
+            "price": 1338.08,
+            "change": 6.57,
+            "direction": "up"
         },
         "VIX": {
-            "price": 17.12,
-            "change": 0.12,
+            "price": 17.35,
+            "change": 0.35,
             "direction": "up"
         },
         "FED_RATE": {
