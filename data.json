@@ -1,5 +1,5 @@
 {
-    "updated_at": "2026-12-26 02:33:40",
+    "updated_at": "2026-12-26 07:40:11",
     "macro": {
         "US30Y": {
             "price": 5.43,
@@ -32,9 +32,9 @@
             "direction": "up"
         },
         "USD_KRW": {
-            "price": 1342.14,
-            "change": 5.89,
-            "direction": "up"
+            "price": 1332.78,
+            "change": -3.47,
+            "direction": "down"
         },
         "VIX": {
             "price": 14.82,
