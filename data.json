@@ -1,5 +1,5 @@
 {
-    "updated_at": "2027-01-01 12:39:39",
+    "updated_at": "2027-01-01 21:29:01",
     "macro": {
         "US30Y": {
             "price": 5.58,
@@ -17,18 +17,18 @@
             "direction": "up"
         },
         "WTI": {
-            "price": 80.64,
-            "change": 4.28,
+            "price": 80.87,
+            "change": 4.51,
             "direction": "up"
         },
         "GOLD": {
-            "price": 3588.9,
-            "change": 55.3,
+            "price": 3596.7,
+            "change": 63.1,
             "direction": "up"
         },
         "SILVER": {
-            "price": 42.54,
-            "change": 2.27,
+            "price": 42.44,
+            "change": 2.17,
             "direction": "up"
         },
         "USD_KRW": {
